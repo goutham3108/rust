@@ -9,4 +9,9 @@ fn main(){
         "You are average height."
     };
     println!("{}", result);
+    //Shadowing to different type
+    //string to boolean
+    let health= if height>180 {"good"} else {"unknown"};
+    let health =if height>180 {true} else {false};
+    println!("Health is {}", health);
 }
