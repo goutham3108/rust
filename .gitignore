@@ -1,5 +1,9 @@
 # Rust
 /target/
+/target
+target/
+*.o
+*.obj
 Cargo.lock
 */Cargo.lock
 **/*.rs.bk
@@ -11,6 +15,7 @@ Cargo.lock
 *.swp
 *.swo
 *~
+*.d
 .DS_Store
 
 # Environment
